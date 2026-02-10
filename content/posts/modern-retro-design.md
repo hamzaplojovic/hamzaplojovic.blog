@@ -1,5 +1,6 @@
 ---
 title: "The Stack I Use for Every New SaaS in 2024"
+description: "Python + FastAPI + React + PostgreSQL. How to build profitable SaaS with boring technology and deploy in under a week."
 date: 2024-01-10
 draft: false
 tags: ["engineering", "saas", "infrastructure"]

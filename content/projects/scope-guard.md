@@ -1,6 +1,7 @@
 ---
 title: Scope Guard
 description: Real-time code security analyzer for TypeScript and JavaScript. Detects scope leaks, memory issues, and variable exposure before they hit production.
+image: https://hamzaplojovic.blog/og-image.png
 status: Active
 year: 2024
 link: https://scopeguard.hamzaplojovic.blog

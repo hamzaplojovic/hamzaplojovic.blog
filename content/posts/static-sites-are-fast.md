@@ -1,5 +1,6 @@
 ---
 title: "What I Learned Burning Through $50K on My First Startup"
+description: "Honest lessons from a failed startup: wrong market, premature hiring, and terrible unit economics. What I'd do differently."
 date: 2024-01-05
 draft: false
 tags: ["startups", "lessons", "growth"]

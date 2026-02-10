@@ -1,5 +1,6 @@
 ---
 title: "Why I Stopped Building Features and Started Shipping Products"
+description: "How cutting features instead of adding them doubled trial-to-paid conversion. The lesson every startup founder needs to learn."
 date: 2024-01-15
 draft: false
 tags: ["startups", "product", "saas"]

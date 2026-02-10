@@ -1,16 +1,24 @@
-baseURL = "http://localhost:1313/"
+baseURL = "https://hamzaplojovic.blog/"
 languageCode = "en-us"
 title = "Hamza Plojovic"
 theme = "retro-blog"
 paginate = 10
 summaryLength = 30
 
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = -1
+
 [params]
   description = "Building startups, shipping SaaS, writing about the process."
   author = "Hamza Plojovic"
+  authorurl = "https://hamzaplojovic.blog"
   tagline = "Build. Ship. Learn."
   linkedin = "https://linkedin.com/in/hamzaplojovic"
   github = "https://github.com/hamzaplojovic"
+  twitter = "https://twitter.com/hamzaplojovic"
+  image = "https://hamzaplojovic.blog/og-image.png"
 
 [taxonomies]
   tag = "tags"
