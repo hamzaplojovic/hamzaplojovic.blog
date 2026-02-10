@@ -1,0 +1,46 @@
+{{ define "main" }}
+
+<!-- Projects Hero -->
+<section class="projects-hero">
+  <div class="projects-hero-content">
+    <div class="section-label">Portfolio</div>
+    <h1>Shipping Real Products</h1>
+    <p>A collection of projects built from the ground up. Startups, SaaS platforms, and infrastructure tools.</p>
+  </div>
+</section>
+
+<!-- Projects Grid -->
+<section class="projects-section">
+  <div class="projects-grid">
+    {{ $projects := where .Site.RegularPages "Section" "projects" }}
+    {{ range $projects }}
+    <article class="project-card reveal">
+      <div class="project-card-content">
+        <span class="project-status">{{ .Params.status | default "Active" }}</span>
+        <h2>{{ .Title }}</h2>
+        <p class="project-description">{{ .Params.description | default .Summary }}</p>
+
+        {{ with .Params.tags }}
+        <div class="project-tags">
+          {{ range . }}<span class="project-tag">{{ . }}</span>{{ end }}
+        </div>
+        {{ end }}
+
+        <div class="project-meta">
+          {{ with .Params.year }}<span class="project-year">{{ . }}</span>{{ end }}
+          {{ with .Params.link }}
+          <a href="{{ . }}" target="_blank" class="project-link">
+            Visit Project
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          {{ end }}
+        </div>
+      </div>
+    </article>
+    {{ end }}
+  </div>
+</section>
+
+{{ end }}

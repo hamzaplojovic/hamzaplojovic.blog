@@ -1,0 +1,16 @@
+baseURL = "http://localhost:1313/"
+languageCode = "en-us"
+title = "Hamza Plojovic"
+theme = "retro-blog"
+paginate = 10
+summaryLength = 30
+
+[params]
+  description = "Building startups, shipping SaaS, writing about the process."
+  author = "Hamza Plojovic"
+  tagline = "Build. Ship. Learn."
+  linkedin = "https://linkedin.com/in/hamzaplojovic"
+  github = "https://github.com/hamzaplojovic"
+
+[taxonomies]
+  tag = "tags"

@@ -1,0 +1,12 @@
+name = "Retro Blog"
+license = "MIT"
+licenselink = "https://github.com/yourusername/hugo-retro-blog/blob/master/LICENSE"
+description = "A modern retro blog theme with 5 switchable designs"
+homepage = "https://github.com/yourusername/hugo-retro-blog"
+tags = ["blog", "retro", "themes", "minimal"]
+features = ["responsive", "dark", "light"]
+min_version = "0.68.0"
+
+[author]
+name = "You"
+homepage = "https://example.com"

@@ -1,0 +1,18 @@
+{{ define "main" }}
+
+<section class="posts-section">
+  <div class="section-header">
+    <h2>Topics</h2>
+  </div>
+
+  <div class="post-list">
+    {{ range .Pages }}
+    <article class="post-item reveal">
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <span class="text-dim">{{ len .Pages }} {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }}</span>
+    </article>
+    {{ end }}
+  </div>
+</section>
+
+{{ end }}
